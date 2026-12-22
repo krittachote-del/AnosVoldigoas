@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "All rights reserved"
+
+[[mods]]
+modId = "anos_voldigoad"
+version = "1.0.0"
+displayName = "Anos Voldigoad"
+description = '''
+Demon King Anos Voldigoad as a boss, with his weapon. Powers and characters are placeholders until checked against the novel.
+'''
+
+[[dependencies.anos_voldigoad]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.anos_voldigoad]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "BOTH"
